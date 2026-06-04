@@ -2,3 +2,4 @@ nvflare~=2.6rc
 scikit-learn>=1.0.0 
 seaborn
 tensorboard
+hvac
